@@ -8,6 +8,22 @@ Plugin do [JOSM](https://josm.openstreetmap.de/) que procura, por estado, munic�
 
 ---
 
+## Capturas de tela
+
+**Menu Ferramentas → checkBusca-Poi-Edi**
+
+![Menu Ferramentas](docs/menu-ferramentas.png)
+
+**Janela de busca**, com a lista de resultados, as sugestões de correção e o botão **Sobre**
+
+![Resultados da busca](docs/resultados-busca.png)
+
+**Janela Sobre**, com os dados do plugin, a licença e o contato
+
+![Janela Sobre](docs/janela-sobre.png)
+
+---
+
 ## Instalar
 
 ### Pela lista de plugins do JOSM
